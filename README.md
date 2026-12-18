@@ -1,5 +1,4 @@
 # G10 Macro Momentum: Trading Bonds, Equities and Currencies on Trends in Fundamentals
-📊 **Live dashboard:** [Macro Strategy Monitor](https://gabsmm18.github.io/Macro-Strategy-Monitor/) – weekly signals, positions and performance of all my macro strategies.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gabsmm18/g10-macro-momentum/blob/main/notebooks/macro_momentum.ipynb)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
@@ -276,4 +275,4 @@ Removing the equity-trend theme leaves a Sharpe of 0.59. The strategy is therefo
 
 *Part of my portfolio of systematic macro strategies. See also the [Macro Strategy Monitor](https://gabsmm18.github.io/Macro-Strategy-Monitor/), which tracks all strategies weekly, and [G10 FX Carry, Value & Momentum](https://github.com/gabsmm18/g10-fx-carry-value-momentum).*
 
-Mattia Mariani · MSc Applied Economics and Finance, Copenhagen Business School · mattia.mariani02@gmail.com
+Mattia Mariani · mattia.mariani02@gmail.com
