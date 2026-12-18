@@ -1,4 +1,5 @@
 # G10 Macro Momentum: Trading Bonds, Equities and Currencies on Trends in Fundamentals
+📊 **Live dashboard:** [Macro Strategy Monitor](https://gabsmm18.github.io/Macro-Strategy-Monitor/) – weekly signals, positions and performance of all my macro strategies.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gabsmm18/g10-macro-momentum/blob/main/notebooks/macro_momentum.ipynb)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
@@ -262,22 +263,6 @@ Removing the equity-trend theme leaves a Sharpe of 0.59. The strategy is therefo
 - **History:** the euro starts in 1999, so the euro currency enters the FX book only from then.
 - **Not included:** the paper's fourth asset class (short-term interest-rate futures) and analyst forecasts.
 
----
-
-## 7. How to run
-
-1. Open the notebook in Colab with the badge at the top.
-2. Get a free API key from [FRED](https://fred.stlouisfed.org/docs/api/api_key.html) and add it in **Colab Secrets** as `FRED_API_KEY`. Never paste it into the notebook.
-3. Run all cells. Downloads are cached in `data_cache/`.
-
-```
-├── notebooks/macro_momentum.ipynb   # full analysis with outputs
-├── src/macro_momentum.py            # data pipeline, signals, portfolios, statistics
-├── figures/                         # charts used in this README
-└── requirements.txt
-```
-
----
 
 ## References
 
